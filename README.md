@@ -1,52 +1,86 @@
-# Hi, I'm Teresa 👋
+# 👋 Hi, I'm Teresa
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Full-Stack+Developer;Always+learning+new+things" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Keep+coding%2C+keep+learning!" />
 </p>
 
 <p align="center">
-  <a href="你的个人网站">个人网站</a> ·
-  <a href="你的邮箱">联系我</a> ·
-  <a href="你的博客">博客</a>
+  <img src="https://komarev.com/ghpvc/?username=SSHBOX&label=Profile%20Views&color=0e75b6&style=flat" alt="访客统计" />
+  <img src="https://img.shields.io/github/followers/SSHBOX?label=Followers&style=flat&color=blue" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/SSHBOX?label=Stars&style=flat&color=yellow" alt="GitHub Stars" />
 </p>
-
-## 🙋‍♂️ About Me
-
-- 🔭 我正在做：你的项目或研究方向
-- 🌱 我正在学习：你正在学习的技术
-- 💬 可以和我聊：编程、开源、技术分享
-- ⚡ 一句话介绍：你的个性签名
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,docker&perline=10" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,git,github,docker&perline=11" />
 </p>
 
-## 🚀 Featured Projects
-
-| 项目 | 简介 | 技术栈 |
-|---|---|---|
-| [项目一](项目链接) | 项目简介 | React / Node.js |
-| [项目二](项目链接) | 项目简介 | Python / FastAPI |
-
-## 📊 GitHub Stats
+## 📊 GitHub 统计
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SSHBOX&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SSHBOX&layout=compact&theme=tokyonight" height="165" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=SSHBOX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SSHBOX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    height="165"
+  />
 </p>
 
-## 🔥 Contribution Streak
+## 🔥 GitHub 连续打卡
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SSHBOX&theme=tokyonight" />
+  <img
+    src="https://streak-stats.demolab.com?user=SSHBOX&theme=tokyonight&hide_border=true"
+  />
 </p>
 
-## 🐍 My Contributions
+## 🏆 GitHub 资料奖杯
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SSHBOX/SSHBOX/output/github-contribution-grid-snake.svg" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=SSHBOX&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"
+  />
+</p>
+
+## 📈 GitHub 活动统计图
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=SSHBOX&theme=tokyo-night&hide_border=true&area=true"
+  />
+</p>
+
+## 🏅 GitHub 徽章
+
+<p align="center">
+  <img src="https://img.shields.io/github/commit-activity/y/SSHBOX/sshbox?style=for-the-badge&logo=github&label=Commits" />
+  <img src="https://img.shields.io/github/last-commit/SSHBOX/sshbox?style=for-the-badge&logo=github&label=Last%20Commit" />
+  <img src="https://img.shields.io/github/repo-size/SSHBOX/你sshbox?style=for-the-badge&logo=github&label=Repo%20Size" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Code-JavaScript-yellow?style=flat-square&logo=javascript" />
+  <img src="https://img.shields.io/badge/Code-TypeScript-blue?style=flat-square&logo=typescript" />
+  <img src="https://img.shields.io/badge/Framework-React-61DAFB?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/Tool-Git-F05032?style=flat-square&logo=git" />
+</p>
+
+## 🚀 精选项目
+
+<p align="center">
+  <a href="https://github.com/SSHBOX/项目一">
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=SSHBOX&repo=项目一&theme=tokyonight&hide_border=true"
+    />
+  </a>
+  <a href="https://github.com/SSHBOX/项目二">
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=SSHBOX&repo=项目二&theme=tokyonight&hide_border=true"
+    />
+  </a>
 </p>
 
 ---
